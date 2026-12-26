@@ -1,0 +1,97 @@
+/* 
+1. What is Java ?
+    Java is a high-levelo, class-based, Object Oriented Programming language
+designed to have as few implementation dependencies as possible.
+
+- Created by - James Gosling at Sun Microsystems(later acquired by Oracle)
+- Initial Release - 1995
+- Core Philosophy - WORA(Write Once Run ANywhere)
+
+2. Key Features -
+    i. platform independent - programs compile into Bytecode (.class fiels) 
+        which run on any operating systems equiped with a Java virtual Machine (JVM).
+        
+    ii. object oriented - Grounded in 4 pillars of OOP's
+        
+    iii. Robust & Secure - Automatic garbage collection, strong type-checking 
+        exception handling & no explicit pointers.
+        
+    iv. Multithreaded - Built-in concurrency support for running multiple tasks 
+        Simultanously.
+        
+    v. compiled & Interpreted - source code is first compiled into byte code, 
+        then interpreted / JIT - compiled into native machine instructions at runtime.
+
+3. The core architechture (JDK, JRE, JVM)-   
+        +---------------------------------------------------------------+
+        | JDK (Java Development Kit)                                    |
+        | - Development tools: javac, jdb, javadoc, jar                 |
+        |                                                               |
+        |   +-------------------------------------------------------+   |
+        |   | JRE (Java Runtime Environment)                        |   |
+        |   | - Core class libraries and supporting files           |   |
+        |   |                                                       |   |
+        |   |   +-----------------------------------------------+   |   |
+        |   |   | JVM (Java Virtual Machine)                    |   |   |
+        |   |   | - Class Loader, Memory, Execution Engine      |   |   |
+        |   |   +-----------------------------------------------+   |   |
+        |   +-------------------------------------------------------+   |
+        +---------------------------------------------------------------+
+*/
+
+/*
+4. Structure of Java Program
+    i. Documentation Section (Comments - Optional)
+    Author: Your Name
+    Purpose: Minimal Java program structure
+
+    ii. Package Declaration (Optional)
+    package com.notes.basics;
+
+    iii. Import Statements (Optional)
+*/ 
+ 
+import java.util.*;
+
+// iv. Class Declaration (Mandatory)
+    public class IntrotoJava {
+
+// v. Main Method - Program Entry Point
+    public static void main(String[] args) {
+        
+// vi. Executable Statements
+        System.out.println("Hello World!");
+        
+// vii. Non-Executable Statements
+
+// Single-line comment
+
+/* Multi-line block comment */
+    }
+}
+
+/* 
+How does Java code run?
+
+   Source Code             Bytecode              Machine Code
+ [HelloWorld.java] ----> [HelloWorld.class] ----> [CPU Execution]
+        |                       |                       |
+   Compiled by             Loaded into              Run by JIT /
+     `javac`                   JVM                  Interpreter 
+     
+# Compile source code to bytecode (.class file)
+javac IntrotoJava.java
+
+# Run compiled bytecode on the JVM
+java IntrotoJava.java   
+*/
+
+/*
+6. Naming conventions -
+    i. classes & Interfaces : Pascal Case (eg Student Record )
+    ii. Methods & variables : Camle Case (eg roll Number)
+    iii. constants : (UPPER - SNAKE - CASE ) (eg MAX - RETRY_COUNT)
+    iv. Package names : all - lowercase , reverse domain (eg com.ex.project)
+    v. File Rule : The file name must match the public class name exactly (e.g. Main. Java )
+
+*/
